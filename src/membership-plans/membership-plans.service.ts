@@ -4,6 +4,7 @@ import { Repository } from 'typeorm';
 import { MembershipPlan } from './membership-plan.entity';
 import { CreateMembershipPlanDto, UpdateMembershipPlanDto } from './membership-plan.dto';
 
+// Service ini digunakan untuk mengelola data paket membership, mulai dari menambah, menampilkan, mencari, mengubah, hingga menghapus paket.
 @Injectable()
 export class MembershipPlansService {
   constructor(@InjectRepository(MembershipPlan) private repo: Repository<MembershipPlan>) {}
