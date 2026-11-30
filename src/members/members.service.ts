@@ -8,6 +8,8 @@ import { SessionParticipant } from '../training-sessions/session-participant.ent
 import { withStatus } from '../memberships/memberships.service';
 import { today } from '../common/date.util';
 
+// Layanan untuk mengelola data anggota
+
 @Injectable()
 export class MembersService {
   constructor(
